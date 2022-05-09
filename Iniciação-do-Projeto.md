@@ -1,7 +1,7 @@
 ##  Os valores abaixo foram criados assumindo um cenário de AdSense de um CPM de R$7,00 e um CPC de R$0,35
 
 ### Assumindo um aporte inicial de R$4900,00 divididos da seguinte forma:
-![image](https://user-images.githubusercontent.com/83510234/167502593-37c84c86-c145-4197-bd46-2f52c0f48f4d.png)
+![image](https://user-images.githubusercontent.com/83510234/167504727-69fdaa19-de19-4d52-9f51-ade7730c3512.png)
 
 Se obtém um resultado de necessidade de 225 usuários iniciais e uma taxa de captação de novos usuários de 10% ao mês para que 
 o negócio tenha um payback em menos de 24 meses.
