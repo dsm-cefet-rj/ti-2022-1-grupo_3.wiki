@@ -6,7 +6,7 @@
 Se obtém um resultado de necessidade de 225 usuários iniciais e uma taxa de captação de novos usuários de 10% ao mês para que 
 o negócio tenha um payback em menos de 24 meses.
 
-![image](https://user-images.githubusercontent.com/83510234/167504257-5659fef3-f33f-45c3-bc62-bfa8c3448322.png)
+![image](https://user-images.githubusercontent.com/83510234/167504371-c96deb89-d80a-4fff-9660-84c9aa033085.png)
 ![image](https://user-images.githubusercontent.com/83510234/167504301-8b7192a9-c53c-47d7-b8ef-7e181aed55a3.png)
 ![image](https://user-images.githubusercontent.com/83510234/167504308-fa3c1470-684a-46e0-851f-1be5175b042f.png)
 
