@@ -31,4 +31,6 @@ Os dados acima resultam nos seguintes dados:
 * Sem concorrência
 
 ## Risco
-* CPM, CPC e número de acessos e aquisição de novos clientes alto
+* CPM necessário alto
+* CPC necessário alto
+* Número de acessos e aquisição de novos clientes  necessários altos
