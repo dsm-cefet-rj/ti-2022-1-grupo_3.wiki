@@ -21,4 +21,4 @@ Os dados acima resultam nos seguintes dados:
 * O VPL é o Valor Presente Líquido
 * O Payback é o tempo que o investimento demora a se pagar.
 
-### A relação Benefício-custo do projeto é de 1,78 levando em conta o prazo de 24 meses. Sendo o cálculo a receita total ( R$23.699,53 ) dividido pelo custo total ( R$ 133.00,00)
+### A relação Benefício-custo do projeto é de 1,78 levando em conta o prazo de 24 meses. Sendo o cálculo a receita total ( R$23.699,53 ) dividido pelo custo total ( R$13.300,00 )
