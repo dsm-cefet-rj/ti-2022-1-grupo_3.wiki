@@ -29,6 +29,7 @@ Os dados acima resultam nos seguintes dados:
 
 ## Benefício
 * Sem concorrência
+* Se aproveita da alta em serviços digitais e por aplicativos devido a aceleração cultural causada pela pandemia
 
 ## Risco
 * CPM necessário alto
