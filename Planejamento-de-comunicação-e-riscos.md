@@ -7,6 +7,13 @@ A forma como os membros da equipe se comunicarão será:
 * A equipe dos desenvolvedores poderá, caso necessidade, solicitar ao PM uma reunião presencial, nas dependências do CEFET, ou à distância, pela plataforma Microsoft Teams.
 * A comunicação entre a equipe de gerência e a de desenvolvedores deverá ser feita através da plataforma Microsoft Teams, pela equipe "TI-2022-1 Grupo 3".
 
+Para garantir que o tempo dos recursos durante as reuniões seja bem aproveitado, o gerente do projeto adotou algumas regras (código de conduta) para as mesmas:
+* Uso recreativo de notebooks e celulares não são tolerados durante às reuniões (apenas se necessário para o andamento das reuniões);
+* Discussão e participação de todos os desenvolvedores é bem-vinda;
+* Feedbacks construtivos deverão ser dados com a pessoa presente e, de preferência, dados somente entre a pessoa a dar o feedback e a pessoa a receber o feedback.
+* De preferência, as pautas das reuniões precisam ser divulgadas com antecedência (pelo menos 24h antes) para os participantes e os mesmos devem confirmar o a ciência;
+* De preferência, a duração das reuniões deve durar 1h para que as mesmas não fiquem improdutivas.
+
 ## Riscos
 ### Mapeamento e classificação dos riscos
 
