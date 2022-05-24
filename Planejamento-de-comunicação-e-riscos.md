@@ -14,6 +14,8 @@ Para garantir que o tempo dos recursos durante as reuniões seja bem aproveitado
 * De preferência, as pautas das reuniões precisam ser divulgadas com antecedência (pelo menos 24h antes) para os participantes e os mesmos devem confirmar o a ciência;
 * De preferência, a duração das reuniões deve durar 1h para que as mesmas não fiquem improdutivas.
 
+O esquema de comunicações pode ser acessado [AQUI](https://docs.google.com/spreadsheets/d/1Hp4KjktG_p2Mb_t6k6aZesDQpYeFbLdcfa084l9DT94/edit?usp=sharing)
+
 ## Riscos
 ### Mapeamento e classificação dos riscos
 
