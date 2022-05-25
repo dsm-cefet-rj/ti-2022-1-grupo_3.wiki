@@ -20,6 +20,9 @@ O esquema de comunicações pode ser acessado [AQUI](https://docs.google.com/spr
 ### EAR
 Clique [AQUI](https://docs.google.com/spreadsheets/d/1C9UOcvw5M_UacQggE6qg0JMS2to8LM3Y5qjBU2bTqz4/edit?usp=sharing) para visualizar a EAR.
 
+![image](https://user-images.githubusercontent.com/95001119/170351479-fcf57ad5-1a44-4841-a341-f1d423f1d5e8.png)
+
+
 ![EAR](https://user-images.githubusercontent.com/95001119/170342112-f2cd5da9-1720-4850-8709-305bb119190a.png)
 
 ### Definição de Probabilidade e Impacto
