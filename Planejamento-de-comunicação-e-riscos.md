@@ -17,8 +17,11 @@ Para garantir que o tempo dos recursos durante as reuniões seja bem aproveitado
 O esquema de comunicações pode ser acessado [AQUI](https://docs.google.com/spreadsheets/d/1Hp4KjktG_p2Mb_t6k6aZesDQpYeFbLdcfa084l9DT94/edit?usp=sharing)
 
 ## Riscos
-### Mapeamento e classificação dos riscos
+### EAR
+Clique [AQUI](https://docs.google.com/spreadsheets/d/1C9UOcvw5M_UacQggE6qg0JMS2to8LM3Y5qjBU2bTqz4/edit?usp=sharing) para visualizar a EAR.
 
-### Análise qualitativa de riscos
+### Definição de Probabilidade e Impacto
 
-### Análise quantitativa de riscos
+### Análise Qualitativa dos Riscos
+
+### Análise Quantitativa dos Riscos
