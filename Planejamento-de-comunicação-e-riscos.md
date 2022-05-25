@@ -16,6 +16,9 @@ Para garantir que o tempo dos recursos durante as reuniões seja bem aproveitado
 
 O esquema de comunicações pode ser acessado [AQUI](https://docs.google.com/spreadsheets/d/1Hp4KjktG_p2Mb_t6k6aZesDQpYeFbLdcfa084l9DT94/edit?usp=sharing)
 
+![image](https://user-images.githubusercontent.com/95001119/170351589-c68f5473-4010-48d4-88b6-f8ca0cba5780.png)
+
+
 ## Riscos
 ### EAR
 Clique [AQUI](https://docs.google.com/spreadsheets/d/1C9UOcvw5M_UacQggE6qg0JMS2to8LM3Y5qjBU2bTqz4/edit?usp=sharing) para visualizar a EAR.
