@@ -26,6 +26,9 @@ Clique [AQUI](https://docs.google.com/spreadsheets/d/1C9UOcvw5M_UacQggE6qg0JMS2t
 
 [Planilha - Definição de Probabilidade e Impacto](https://docs.google.com/spreadsheets/d/18CGuafxAKcaVvx2_1Gb5ExfpQKLv7qBkeLtsAEAANcM/edit?usp=sharing)
 
+![image](https://user-images.githubusercontent.com/95001119/170351394-02cc678f-75f7-4f72-a34e-05ce00df28f9.png)
+
+
 ### Análise Qualitativa dos Riscos
 
 ### Análise Quantitativa dos Riscos
