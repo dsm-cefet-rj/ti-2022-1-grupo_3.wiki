@@ -36,4 +36,8 @@ Clique [AQUI](https://docs.google.com/spreadsheets/d/1C9UOcvw5M_UacQggE6qg0JMS2t
 
 ### Análise Qualitativa dos Riscos
 
+[Planilha - Análise Qualitativa dos Riscos](https://docs.google.com/spreadsheets/d/19GY8D4wdXb76gGJSH-SQ6B_SDUZOV2KcshPJTLGA0Ms/edit?usp=sharing)
+
+![image](https://user-images.githubusercontent.com/95001119/170393108-9ab8b28e-9dea-40bf-8326-3c49830b9dc9.png)
+
 ### Análise Quantitativa dos Riscos
