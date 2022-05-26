@@ -40,4 +40,3 @@ Clique [AQUI](https://docs.google.com/spreadsheets/d/1C9UOcvw5M_UacQggE6qg0JMS2t
 
 ![image](https://user-images.githubusercontent.com/95001119/170393108-9ab8b28e-9dea-40bf-8326-3c49830b9dc9.png)
 
-### Análise Quantitativa dos Riscos
