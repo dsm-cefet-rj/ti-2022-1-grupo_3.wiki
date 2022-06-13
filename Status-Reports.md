@@ -1,4 +1,4 @@
 ## Data de Apresentação: 13/06/2022 ##
 
-![trabalhoGPTI(1)](https://user-images.githubusercontent.com/83510234/173458287-b41297e0-b857-4cd7-aa27-4ec07aedcdbe.png)
+![trabalhoGPTI(2)](https://user-images.githubusercontent.com/83510234/173458469-03797419-9306-4874-98fc-d83565f7eb41.png)
 
