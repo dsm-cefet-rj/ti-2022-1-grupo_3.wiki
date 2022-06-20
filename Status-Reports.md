@@ -2,3 +2,11 @@
 
 ![trabalhoGPTI(2)](https://user-images.githubusercontent.com/83510234/173458469-03797419-9306-4874-98fc-d83565f7eb41.png)
 
+
+## Data de Apresentação: 20/06/2022 ##
+
+Link pode ser acessado [AQUI](https://docs.google.com/spreadsheets/d/11ttu1CbrLDF3nDHHqiRzX0SVg3wFk-5dP_ZV2E2Rmqk/edit?usp=sharing)
+
+![image](https://user-images.githubusercontent.com/95001119/174675128-027f794c-73fe-47a0-8ac4-4edfe765da9b.png)
+
+![image](https://user-images.githubusercontent.com/95001119/174675165-0895eea7-858b-4946-b96f-a89463eebaf2.png)
