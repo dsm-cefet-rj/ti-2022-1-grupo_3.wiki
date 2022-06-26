@@ -4,4 +4,4 @@ Clique [AQUI](https://docs.google.com/spreadsheets/d/1O9V91NoJej6tUwaeH4P4q0zNJ2
 
 ## Planejamento de qualidade
 
-A qualidade será avaliada principalmente através de testes automatizados, unitários usando Jest e Integrados usando Selenium, serão pensados testes e resultados esperados em cada endpoint de cada ator e os componentes, funções e endpoints deverão passar nos testes criados. Os testes serão pensados e feitos junto com o desenvolvimento dos respectivos atores (CRUD e Componente react). Grandes entregas também serão homologadas pelos participantes do grupo para garantir uma experiência de usuário aprimorada.
+Os testes serão feitos de forma manual. Os testes serão pensados e feitos junto com o desenvolvimento dos respectivos atores (CRUD e Componente react). Grandes entregas também serão homologadas pelos participantes do grupo para garantir uma experiência de usuário aprimorada.
