@@ -1,4 +1,3 @@
-## Área de Riscos
-O painel de riscos pode ser acessado aqui: [LINK](https://docs.google.com/spreadsheets/d/1ouG56Rv-bWGOxa2xCsYtxLHULDn-_bjhTj1YLt983DA/edit?usp=sharing)
+## Área de Riscos e de Partes Interessadas
 
-## Área de Partes Interessadas
+O painel de riscos e das áreas interessadas pode ser acessado aqui: [LINK](https://docs.google.com/spreadsheets/d/1yuakTwOuAIJ6I-PUXHShhIaOr8O_udYvkXGXuQKZY_I/edit?usp=sharing)
