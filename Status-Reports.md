@@ -13,5 +13,8 @@ Link pode ser acessado [AQUI](https://docs.google.com/spreadsheets/d/11ttu1CbrLD
 
 ##Data de Apresentação: 18/07/2022
 
+![image](https://user-images.githubusercontent.com/83510234/179576582-0d94fbef-8f4b-4c13-9b24-7353913ba808.png)
+
+PDF(Alta Resolução):
 [Status_Report.pdf](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_3/files/9134329/Status_Report.pdf)
 
